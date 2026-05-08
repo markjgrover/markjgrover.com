@@ -117,8 +117,6 @@ When the role dropdown changes, `applyRole()` is called again with the new role 
 
 ## Running Locally
 
-No build step required. Serve the `portfolio/` directory with any static file server:
-
 ### VS Code Live Server (Recommended)
 
 If you use VS Code, the Live Server extension is the easiest way to run the site locally.
@@ -129,6 +127,8 @@ If you use VS Code, the Live Server extension is the easiest way to run the site
 4. The site will open automatically at `http://127.0.0.1:5500`
 
 Live Server watches for file changes and reloads the browser automatically — no manual refresh needed.
+
+### No build step required. Serve the `portfolio/` directory with any static file server:
 
 ```bash
 # Python
