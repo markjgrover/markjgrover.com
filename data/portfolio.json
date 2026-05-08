@@ -1,0 +1,847 @@
+{
+  "roles": {
+    "all": {
+      "label": "All Roles",
+      "headline": [
+        "17 years of enterprise program leadership — documented. I build and fix the programs that matter at global scale. Use the role filter above to explore my work through a specific lens.",
+        "The purpose of this portfolio site is to augment my resume and add additional depth and details not typically found in a two page resume. This site is intentionally dynamic, reflecting years of experience and technical skills while also making the content easy to find and consume. I built this site myself using AI as an assistant - additional evidence of my abilities to utilize AI in a constructive and useful manner. Use the role filter above to explore other dimensions of my experience."
+      ],
+      "about": [
+        "Senior Technical Program Manager with 17+ years of experience delivering complex digital platform, infrastructure, and AI-enabled initiatives within global enterprise environments. Proven ability to coordinate cross-functional engineering teams, manage risk and dependencies, and provide executive visibility across the software development lifecycle. PMP-certified with a strong technical foundation and Microsoft Certified AI Transformation Leader, with experience driving platform-based learning, workforce enablement, and cross-functional programs that support enterprise AI adoption. Background includes infrastructure optimization, automation, and enterprise-scale platform transformation in highly matrixed environments."
+      ],
+      "resume": "assets/Mark-Grover-Resume.pdf"
+    },
+    "pm": {
+      "label": "Sr. Program Manager",
+      "about": [
+        "Senior Technical Program Manager with 17+ years driving enterprise-scale platform, AI enablement, and infrastructure programs at global organizations. Known for recovering stalled initiatives and delivering results — turned around IBM's enterprise LXP program and delivered production-ready prototypes in 30 days; scaled IBM's AI education ecosystem to 119,000+ global learners on Coursera; eliminated 700+ redundant infrastructure components through automation, reducing operational overhead and cloud cost; and managed platform programs serving 1M+ IBM employees and enterprise customers globally. PMP-certified with a Master's in Computer Science, deep technical fluency across cloud infrastructure, Agile delivery, and AI/ML platform strategy, and a track record of executive stakeholder alignment in highly matrixed environments."
+      ],
+      "headline": [
+        "You're viewing my Sr. Program Manager portfolio. Highlighted below are the programs, platforms, and outcomes that define my work as a Senior Technical Program Manager specializing in AI enablement and enterprise platform delivery.",
+        "The purpose of this portfolio site is to augment my resume and add additional depth and details not typically found in a two page resume. This site is intentionally dynamic, reflecting years of experience and technical skills while also making the content easy to find and consume. I built this site myself using AI as an assistant - additional evidence of my abilities to utilize AI in a constructive and useful manner. Use the role filter above to explore other dimensions of my experience."
+      ],
+      "resume": "assets/Mark-Grover-Resume.pdf"
+    },
+    "ux": {
+      "label": "UX Program Manager",
+      "about": [
+        "Design Program Manager with 17+ years of experience leading cross-functional initiatives at the intersection of UX, platform delivery, and digital experience design within global enterprise environments. Proven ability to partner with design, engineering, and content teams to deliver scalable, user-centered experiences, improve operational workflows, and bring clarity to complex, high-visibility programs. Experienced in supporting UX teams through program structure, prioritization, and delivery execution across rapidly evolving environments. PMP-certified and Microsoft Certified AI Transformation Leader with a strong foundation in platform-based learning, user experience systems, and enterprise-scale digital transformation."
+      ],
+      "headline": [
+        "Welcome to my portfolio! You are viewing a tailored version of my skills and experiences based on my UX Program Manager role. As you navigate this site, you will notice I have highlighted specific skills, portfolio, and credentials that relate to my UX leadership experience. I have a similar layout for my other job roles, selectable from the role filter above.",
+        "The purpose of this portfolio site is to augment my resume and add additional depth and details not typically found in a two page resume. This site is intentionally dynamic, reflecting years of experience and technical skills while also making the content easy to find and consume. I built this site myself using AI as an assistant - additional evidence of my abilities to utilize AI in a constructive and useful manner. Use the role filter above to explore other dimensions of my experience."
+      ],
+      "resume": "assets/Mark-Grover-Resume.pdf"
+    },
+    "enablement": {
+      "label": "Sr. Technical Enablement",
+      "resume": "assets/Mark-Grover-Resume.pdf",
+      "headline": [
+        "Welcome to my portfolio! You are viewing a tailored version of my skills and experiences based on my Sr. Technical Enablement role. As you navigate this site, you will notice I have highlighted specific skills, portfolio, and credentials that relate to my Technical Enablement / Platform Strategy experience. I have a similar layout for my other job roles, selectable from the role filter above.",
+        "The purpose of this portfolio site is to augment my resume and add additional depth and details not typically found in a two page resume. This site is intentionally dynamic, reflecting years of experience and technical skills while also making the content easy to find and consume. I built this site myself using AI as an assistant - additional evidence of my abilities to utilize AI in a constructive and useful manner. Use the role filter above to explore other dimensions of my experience."
+      ],
+      "about": [
+        "Senior Technical Enablement & Program Leader with 17+ years of experience delivering enterprise-scale digital platforms, infrastructure, and AI-enabled learning ecosystems within global organizations. Proven ability to translate complex technical concepts into scalable, user-centric enablement solutions that drive workforce capability, platform adoption, and measurable engagement. PMP-certified with a strong technical foundation and Microsoft Certified AI Transformation Leader, experienced in leading cross-functional initiatives across engineering, UX, and content teams while managing risk, dependencies, and executive visibility across the software development lifecycle. Background includes platform-based learning strategy, AI-driven enablement, infrastructure optimization, automation, and enterprise-scale transformation in highly matrixed environments."
+      ]
+    },
+    "sre": {
+      "label": "Site Reliability Engineer",
+      "about": [
+        "Site Reliability Engineer and Technical Program Leader with 17+ years of experience delivering resilient infrastructure, scalable platforms, and automation-driven solutions within global enterprise environments. Proven ability to improve system reliability, performance, and operational efficiency through infrastructure optimization, standardized provisioning, and proactive incident and risk management. PMP-certified with a strong technical foundation and Microsoft Certified AI Transformation Leader, experienced in leading cross-functional initiatives across engineering and operations teams while providing executive visibility across system performance and delivery health. Background includes network and infrastructure automation (Terraform, NSX-T), large-scale environment simplification, platform reliability engineering, and enterprise transformation in highly matrixed organizations."
+      ],
+      "headline": [
+        "Welcome to my portfolio! You are viewing a tailored version of my skills and experiences based on my Site Reliability Engineering role. As you navigate this site, you will notice I have highlighted specific skills, portfolio, and credentials that relate to my SRE / Infrastructure experience. I have a similar layout for my other job roles, selectable from the role filter above.",
+        "The purpose of this portfolio site is to augment my resume and add additional depth and details not typically found in a two page resume. This site is intentionally dynamic, reflecting years of experience and technical skills while also making the content easy to find and consume. I built this site myself using AI as an assistant - additional evidence of my abilities to utilize AI in a constructive and useful manner. Use the role filter above to explore other dimensions of my experience."
+      ],
+      "resume": "assets/Mark-Grover-Resume.pdf"
+    }
+  },
+
+  "impactMetrics": [
+    {
+      "value": "119,000+",
+      "label": "Global Learners Reached on Coursera",
+      "icon": "fa-user-graduate",
+      "project": "ibm-watson-coursera",
+      "roles": ["enablement", "pm"]
+    },
+    {
+      "value": "7,000+",
+      "label": "Systems Automated Deployment",
+      "icon": "fa-gears",
+      "project": "uncw-desktop-deployment",
+      "roles": ["sre"]
+    },
+    {
+      "value": "700+",
+      "label": "Infrastructure Components Eliminated",
+      "icon": "fa-server",
+      "project": "vmware-nsxt-optimization",
+      "roles": ["sre"]
+    },
+    {
+      "value": "20,000+",
+      "label": "Healthcare Patients Supported",
+      "icon": "fa-heart-pulse",
+      "project": "healthcare-network-modernization",
+      "roles": ["sre", "pm"]
+    },
+    {
+      "value": "30",
+      "label": "Days from Concept to Production UX",
+      "icon": "fa-rocket",
+      "project": "ibm-lxp-platform",
+      "roles": ["ux", "pm"]
+    },
+    {
+      "value": "51% → 25%",
+      "label": "Reduction in \"No Results\" Search Results",
+      "icon": "fa-magnifying-glass",
+      "project": "ibm-training-search-optimization",
+      "roles": ["ux", "pm"]
+    },
+    {
+      "value": "35+",
+      "label": "Platform Pages Delivered in 3 Weeks",
+      "icon": "fa-bolt",
+      "project": "ibm-techxchange",
+      "roles": ["ux", "pm", "enablement"]
+    },
+    {
+      "value": "Dozens",
+      "label": "Initiatives Improved via Workflow System",
+      "icon": "fa-diagram-project",
+      "project": "team-workflow-modernization",
+      "roles": ["pm", "enablement"]
+    }
+  ],
+
+  "portfolio": [
+    {
+      "id": "ibm-techxchange",
+      "title": "IBM TechXchange Platform Rebrand",
+      "summary": "Complete UX redesign integrating IBM Training with the TechXchange developer ecosystem ahead of the annual conference.",
+      "impact": "9,000+ Developers Reached",
+      "roles": ["ux", "pm", "enablement"],
+      "domains": ["experience", "leadership", "enablement"],
+
+      "details": {
+        "challenge": "IBM merged the IBM Training platform with the TechXchange community ecosystem and needed a complete platform redesign prior to the annual TechXchange conference.",
+
+        "role": "I led the UX workstream responsible for redesigning and integrating the training platform with the TechXchange ecosystem.",
+
+        "actions": [
+          "Designed and prototyped 35+ platform pages",
+          "Coordinated design efforts with two additional designers",
+          "Facilitated daily scrum meetings with leadership",
+          "Presented prototypes to executives for rapid feedback",
+          "Produced requirements documentation for engineering"
+        ],
+
+        "results": [
+          "Delivered the full redesign in three weeks",
+          "Successfully launched prior to the IBM TechXchange conference",
+          "Platform presented to 9,000+ developers and IT professionals"
+        ],
+
+        "skills": [
+          "Program Leadership",
+          "Platform UX Leadership",
+          "UX Strategy",
+          "Data-Driven UX",
+          "Rapid Delivery",
+          "Agile Delivery",
+          "Stakeholder Coordination",
+          "Cross-Team Collaboration",
+          "Mentorship"
+        ],
+
+        "tools": ["Figma", "Agile Scrum", "Enterprise Design System"]
+      }
+    },
+    {
+      "id": "ibm-lxp-platform",
+      "title": "Enterprise Adobe Learning Experience Platform",
+      "summary": "UX leadership for IBM’s enterprise learning platform after the design team was eliminated during corporate restructuring.",
+      "impact": "Production Prototypes in 30 Days",
+      "roles": ["ux", "pm", "enablement"],
+      "domains": ["experience", "enablement", "leadership"],
+
+      "details": {
+        "challenge": "IBM launched an enterprise initiative to modernize training delivery by consolidating multiple learning management systems. Early in the project, a corporate restructuring eliminated the five designers responsible for the LXP user experience, leaving the project without UX leadership and no production-ready designs.",
+
+        "role": "I stepped in as the UX lead for the LXP interface while continuing to manage my existing design team.",
+
+        "actions": [
+          "Transitioned the project from static wireframes to prototype-driven development using Figma",
+          "Leveraged a team of four designers to rebuild momentum",
+          "Defined the target end-state experience and managed scope",
+          "Delivered interactive prototypes for engineering implementation",
+          "Coordinated stakeholders across product, design, and engineering"
+        ],
+
+        "results": [
+          "Delivered production-ready prototypes within 30 days",
+          "Enabled engineering teams to begin development immediately",
+          "Established the foundational UX framework for IBM’s enterprise learning platform"
+        ],
+
+        "skills": [
+          "Platform UX Leadership",
+          "Program Leadership",
+          "Data-Driven UX",
+          "UX Strategy",
+          "Agile Delivery",
+          "Stakeholder Coordination",
+          "Cross-Team Collaboration",
+          "Platform Operations",
+          "Product Improvement"
+        ],
+
+        "tools": ["Figma", "Agile Scrum", "Enterprise Design Systems"]
+      }
+    },
+    {
+      "id": "ibm-training-search-optimization",
+      "title": "IBM Training Search Optimization",
+      "summary": "Improved search usability and learner engagement by fixing filter logic that caused high rates of \"No Results Found\" experiences.",
+      "impact": "Reduced No Results from 51% to 25%",
+      "roles": ["ux", "pm", "enablement"],
+      "domains": ["experience", "analytics", "product"],
+
+      "details": {
+        "challenge": "Users of the IBM Training website frequently encountered \"No Results Found\" when searching for courses, leading to frustration, reduced engagement, and poor user experience.",
+
+        "role": "I analyzed search behavior and led efforts to identify and resolve flaws in the filtering logic while collaborating closely with engineering.",
+
+        "actions": [
+          "Analyzed user retention and search behavior using Google Analytics",
+          "Identified filter validation gaps allowing users to select combinations with zero results",
+          "Proposed real-time filter validation to prevent dead-end searches",
+          "Designed dynamic filter counts to display available results before selection",
+          "Partnered with engineering teams to implement and deploy improvements"
+        ],
+
+        "results": [
+          "Reduced \"No Results\" searches from 51% to 25%",
+          "Increased learner engagement by 7.5%",
+          "Improved overall usability of the training platform"
+        ],
+
+        "skills": [
+          "Data-Driven UX",
+          "Analytics",
+          "Product Improvement",
+          "Cross-Team Collaboration"
+        ],
+
+        "tools": ["Google Analytics", "UX Research", "Agile Collaboration"]
+      }
+    },
+
+    {
+      "id": "vmware-nsxt-optimization",
+      "title": "VMware Infrastructure Optimization (NSX-T)",
+      "summary": "Re-architected VMware networking using NSX-T and Terraform automation.",
+      "impact": "700+ Router VMs Eliminated",
+      "roles": ["sre"],
+      "domains": ["infrastructure"],
+
+      "details": {
+        "challenge": "IBM’s VMware migration relied on more than 700 pfSense virtual routers, creating unnecessary infrastructure overhead and operational complexity.",
+
+        "role": "I analyzed the architecture and identified an opportunity to replace the router layer with VMware’s native networking platform.",
+
+        "actions": [
+          "Designed a replacement architecture using VMware NSX-T",
+          "Validated the solution in a lab environment",
+          "Learned Terraform to automate router provisioning",
+          "Built automation scripts for network configuration"
+        ],
+
+        "results": [
+          "Eliminated 700+ router virtual machines",
+          "Reduced infrastructure overhead and cloud compute costs",
+          "Simplified networking architecture and improved scalability"
+        ],
+
+        "skills": [
+          "Infrastructure Architecture",
+          "Network Architecture",
+          "Platform Architecture",
+          "Systems Engineering",
+          "Operational Improvement",
+          "Automation",
+          "Process Automation",
+          "Cloud Networking"
+        ],
+
+        "tools": ["VMware NSX-T", "Terraform", "VMware vSphere"]
+      }
+    },
+    {
+      "id": "jira-workflow-optimization",
+      "title": "Jira Workflow Optimization",
+      "summary": "Redesigned infrastructure request workflows to reduce delays and improve provisioning efficiency.",
+      "impact": "50% Reduction in Clarification Calls",
+      "roles": ["pm", "sre"],
+      "domains": ["leadership", "infrastructure"],
+
+      "details": {
+        "challenge": "Requests for VMware environments often lacked critical infrastructure requirements, leading to delays and repeated clarification calls.",
+
+        "role": "I redesigned the intake workflow to capture structured infrastructure requirements during request submission.",
+
+        "actions": [
+          "Created standardized task templates",
+          "Implemented structured input fields",
+          "Validated the workflow with engineering leadership",
+          "Demonstrated the system for ongoing team adoption"
+        ],
+
+        "results": [
+          "Reduced clarification calls by more than 50%",
+          "Improved request quality and provisioning speed",
+          "Enabled faster deployment of training and demo environments"
+        ],
+
+        "skills": [
+          "Analytics",
+          "Process Automation",
+          "Operational Improvement",
+          "Workflow Engineering",
+          "Workflow Design",
+          "Cross-Team Collaboration"
+        ],
+
+        "tools": ["Jira", "Workflow Automation"]
+      }
+    },
+    {
+      "id": "ibm-techzone-datacenter",
+      "title": "IBM TechZone Datacenter Architecture",
+      "summary": "Designed infrastructure architecture for the relocation of IBM’s TechZone datacenter environment.",
+      "impact": "Full Datacenter Blueprint Delivered",
+      "roles": ["sre"],
+      "domains": ["infrastructure", "leadership"],
+
+      "details": {
+        "challenge": "Following the IBM–Kyndryl separation, the TechZone datacenter needed to relocate to an IBM facility while continuing to support hybrid cloud operations.",
+
+        "role": "I led infrastructure architecture and deployment planning for the new datacenter environment.",
+
+        "actions": [
+          "Designed an 8-rack datacenter layout",
+          "Calculated power and cooling requirements",
+          "Designed network topology",
+          "Coordinated vendor procurement and infrastructure readiness"
+        ],
+
+        "results": [
+          "Delivered a complete infrastructure blueprint for deployment",
+          "Architecture implemented in IBM’s Poughkeepsie datacenter",
+          "Environment continues to support TechZone workloads"
+        ],
+
+        "skills": [
+          "Datacenter Architecture",
+          "Infrastructure Planning",
+          "Stakeholder Coordination"
+        ],
+
+        "tools": ["VMware", "Enterprise Networking"]
+      }
+    },
+    {
+      "id": "ibm-watson-lms",
+      "title": "IBM Watson Academy Learning Platform",
+      "summary": "Developed a scalable learning platform to support global IBM Watson education programs.",
+      "impact": "Global 24/7 Training Delivery",
+      "roles": ["enablement"],
+      "domains": ["enablement", "experience"],
+
+      "details": {
+        "challenge": "IBM Watson training demand exceeded the capacity of instructor-led programs.",
+
+        "role": "I led the development of a digital learning platform capable of scaling IBM Watson education globally.",
+
+        "actions": [
+          "Implemented a Moodle-based LMS platform",
+          "Developed digital training workflows",
+          "Recorded and converted live training into online courses",
+          "Implemented access controls for internal and external learners"
+        ],
+
+        "results": [
+          "Enabled 24/7 global training delivery",
+          "Replaced internal instructor-led training",
+          "Supported rapid adoption of IBM Watson technologies"
+        ],
+
+        "skills": [
+          "Learning Platforms",
+          "Learning Ecosystems",
+          "Platform Architecture",
+          "Platform Operations",
+          "Program Leadership",
+          "Platform UX Leadership",
+          "Systems Engineering",
+          "Product Improvement",
+          "Technical Education",
+          "Data-Driven UX",
+          "UX Strategy",
+          "Agile Delivery",
+          "Mentorship"
+        ],
+
+        "tools": ["Moodle LMS", "Digital Learning Platforms"]
+      }
+    },
+    {
+      "id": "ibm-watson-coursera",
+      "title": "IBM Watson AI Certificate Programs (Coursera)",
+      "summary": "Developed large-scale online AI education programs on Coursera.",
+      "impact": "119,000+ Global Learners",
+      "roles": ["enablement"],
+      "domains": ["enablement"],
+
+      "details": {
+        "challenge": "IBM wanted to expand access to AI and machine learning education for developers worldwide.",
+
+        "role": "I served as the first Coursera Certified Administrator within the IBM Watson organization.",
+
+        "actions": [
+          "Converted partner content into Coursera course structures",
+          "Built quizzes, labs, grading systems, and certificates",
+          "Managed publishing and updates for all courses"
+        ],
+
+        "results": [
+          "Launched 12 courses across two certificate programs",
+          "Delivered 50 hours of learning content",
+          "Reached 119,000+ global learners"
+        ],
+
+        "skills": [
+          "Learning Ecosystems",
+          "Learning Platforms",
+          "Platform Operations",
+          "Technical Education",
+          "Stakeholder Coordination"
+        ],
+
+        "tools": ["Coursera", "Online Learning Platforms"]
+      }
+    },
+    {
+      "id": "cisco-networking-academy",
+      "title": "Cisco Networking Academy Leadership",
+      "summary": "Led networking education programs and student mentorship initiatives.",
+      "impact": "Top 15 North American NetRiders Placement",
+      "roles": ["enablement"],
+      "domains": ["enablement"],
+
+      "details": {
+        "challenge": "Students needed strong technical preparation to succeed in Cisco networking certification programs.",
+
+        "role": "I served as lead instructor for the Cisco Networking Academy program.",
+
+        "actions": [
+          "Earned CCNA and Cisco Certified Academy Instructor credentials",
+          "Expanded the networking program",
+          "Upgraded networking lab infrastructure",
+          "Mentored students and coached competition teams"
+        ],
+
+        "results": [
+          "Student placed 15th in the North American NetRiders competition",
+          "Improved student access to hands-on networking labs"
+        ],
+
+        "skills": [
+          "Technical Education",
+          "Mentorship",
+          "Network Architecture",
+          "Stakeholder Coordination"
+        ],
+
+        "tools": ["Cisco Networking Academy", "Enterprise Networking Labs"]
+      }
+    },
+    {
+      "id": "uncw-desktop-deployment",
+      "title": "Enterprise Desktop Deployment Modernization",
+      "summary": "Modernized campus desktop deployment using automated infrastructure tools.",
+      "impact": "7,000+ Systems Supported",
+      "roles": ["sre"],
+      "domains": ["infrastructure"],
+
+      "details": {
+        "challenge": "UNC Wilmington managed more than 300 system images using manual Ghost imaging.",
+
+        "role": "I led the transition to automated desktop deployment infrastructure.",
+
+        "actions": [
+          "Implemented Microsoft Deployment Toolkit and Microsoft System Center Configuration Manager",
+          "Created automated deployment workflows",
+          "Consolidated hundreds of images into standardized deployments"
+        ],
+
+        "results": [
+          "Supported 7,000+ campus systems",
+          "Enabled remote software deployment",
+          "Received UNCW Employee of the Year"
+        ],
+
+        "skills": [
+          "Enterprise Automation",
+          "Automation",
+          "Systems Engineering",
+          "Network Architecture",
+          "Platform Architecture",
+          "Platform Operations",
+          "Process Automation",
+          "Operational Improvement"
+        ],
+
+        "tools": ["Microsoft SCCM", "Microsoft Deployment Toolkit"]
+      }
+    },
+    {
+      "id": "healthcare-network-modernization",
+      "title": "Healthcare Network Modernization",
+      "summary": "Designed infrastructure connecting multiple rural clinics to shared medical systems.",
+      "impact": "20,000+ Patient Encounters Supported",
+      "roles": ["sre"],
+      "domains": ["infrastructure"],
+
+      "details": {
+        "challenge": "Three rural medical clinics operated isolated computer systems, preventing shared patient records.",
+
+        "role": "I designed the network architecture connecting the clinics.",
+
+        "actions": [
+          "Implemented VPN tunnels between locations",
+          "Installed networking infrastructure",
+          "Coordinated ISP connectivity",
+          "Centralized patient record systems"
+        ],
+
+        "results": [
+          "Unified three clinic locations",
+          "Enabled shared patient data access",
+          "Improved care delivery for 20,000+ patient encounters annually"
+        ],
+
+        "skills": [
+          "Stakeholder Coordination",
+          "Network Architecture",
+          "Systems Integration",
+          "Operational Improvement"
+        ],
+
+        "tools": ["Enterprise Networking", "VPN Infrastructure"]
+      }
+    },
+    {
+      "id": "team-workflow-modernization",
+      "title": "Team Workflow Modernization",
+      "summary": "Transformed project tracking from a static spreadsheet into a collaborative workflow system, improving visibility and reducing operational bottlenecks.",
+      "impact": "Adopted Across Multiple Teams",
+      "roles": ["pm", "enablement", "ux"],
+      "domains": ["operations", "productivity", "leadership"],
+
+      "details": {
+        "challenge": "A 13-person team relied on a single Excel spreadsheet for project tracking, creating bottlenecks, limiting visibility into progress, and increasing reporting overhead for leadership.",
+
+        "role": "I led the introduction of a collaborative workflow system to improve project tracking, coordination, and team transparency.",
+
+        "actions": [
+          "Implemented a Trello-based Kanban board to replace spreadsheet tracking",
+          "Designed workflow stages including backlog, active work, and completed tasks",
+          "Enabled real-time updates for project status and ownership",
+          "Centralized project information to create a single source of truth",
+          "Facilitated adoption and onboarding across the team"
+        ],
+
+        "results": [
+          "Improved visibility across dozens of concurrent initiatives",
+          "Reduced reporting overhead for leadership",
+          "Established a scalable workflow framework adopted by additional teams"
+        ],
+
+        "skills": [
+          "Analytics",
+          "Operational Improvement",
+          "Workflow Design",
+          "Workflow Engineering",
+          "Cross-Team Collaboration"
+        ],
+
+        "tools": ["Trello", "Kanban", "Agile Practices"]
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Randy Taylor",
+      "title": "Development Manager - IBM Training",
+      "company": "IBM",
+      "image": "assets/testimonials/randy.png",
+      "quote": "Mark served as the team lead for the TechXchange training UX experience and delivered outstanding results. Their ability to balance user-centric design with technical requirements ensured a seamless and engaging experience for participants. Mark demonstrated strong leadership, clear communication, and a commitment to excellence throughout the project. I highly recommend Mark for roles that require strategic thinking, collaboration, and expertise in user experience.",
+      "roles": ["ux", "pm", "sre", "enablement", "all"]
+    },
+    {
+      "name": "Kully Kaul",
+      "title": "Events Management Lead - IBM Technology Zone",
+      "company": "IBM",
+      "image": "assets/testimonials/kully.png",
+      "quote": "Mark played a pivotal role in building a new data center in Raleigh from the ground up, designing the new network layout, integrating new servers, and incorporating hardware was critical to our success. What is typically a two-year effort, we nearly accomplished in under six months. Mark’s collaboration, technical depth, and problem-solving mindset consistently drove results. He is proactive, dependable, and a true team player. I would highly recommend Mark to any team looking for a skilled, adaptable, and committed professional.",
+      "roles": ["ux", "pm", "sre", "enablement", "all"]
+    },
+    {
+      "name": "James Collier",
+      "title": "Executive Learning & Enablement Leader",
+      "company": "IBM",
+      "image": "assets/testimonials/james.jpeg",
+      "quote": " I’ve had the pleasure of working with Mark, whose technical depth and practical mindset consistently elevate every project he touches. Mark has an exceptional ability to design and deliver systems that minimize friction — a quality that sets him apart. He approaches each challenge with a focus on best practices, long-term maintainability, and a genuine desire to make technology serve people more effectively. Mark is the kind of developer every organization hopes to have: skilled, reliable, and always looking for smarter ways to get things done.",
+      "roles": ["ux", "pm", "sre", "enablement", "all"]
+    },
+    {
+      "name": "Wendy Donlin Washington, PhD",
+      "title": "Associate Dean of the Graduate School",
+      "company": "University of North Carolina Wilmington",
+      "image": "assets/testimonials/wendy.png",
+      "quote": "Mark is one of the most helpful IT/Computer specialists I've ever worked with. I have had some unusual technical problems, and he has always been very helpful and thorough. Additionally he is extremely pleasant and easy to get along with. A great colleague!",
+      "roles": ["ux", "pm", "sre", "enablement", "all"]
+    }
+  ],
+
+  "credentialSummaries": {
+    "all": "Senior Technical Program Manager and AI Enablement leader with verified credentials spanning program delivery, AI transformation, enterprise infrastructure, and technical education.",
+    "enablement": "Technical enablement leader with formal educator recognition, AI faculty specialization, and enterprise curriculum development experience. My credentials reflect scalable learning design, technical communication, and adoption strategy.",
+    "pm": "PMI-certified Project Management Professional (PMP) with formal Agile and enterprise design thinking training, demonstrating structured program leadership and cross-functional delivery expertise.",
+    "ux": "Enterprise UX practitioner with IBM Design Thinking credentials, accessibility specialization, AI ethics training, and digital learning platform development experience.",
+    "sre": "Infrastructure and reliability-focused engineer with IBM Cloud SRE certification, infrastructure management specialization, and strong networking and security foundations."
+  },
+
+  "topCredentialHighlights": {
+    "all": [
+      "Project Management Professional (PMP)",
+      "Enterprise Design Thinking Co-Creator",
+      "IBM Cloud Associate SRE Principles"
+    ],
+    "enablement": [
+      "IBM AI Skills Academy Faculty SME",
+      "IBM Recognized Teacher/Educator",
+      "CompTIA CTT+ Classroom Trainer Certification"
+    ],
+
+    "pm": [
+      "Project Management Professional (PMP)",
+      "Certified Associate in Project Management (CAPM)",
+      "IBM Agile Explorer"
+    ],
+    "ux": [
+      "Enterprise Design Thinking Co-Creator",
+      "Advancing Accessibility",
+      "Trustworthy AI and AI Ethics"
+    ],
+    "sre": [
+      "IBM Cloud Associate SRE Principles",
+      "Infrastructure & Systems Management Specialty",
+      "MTA: Networking Fundamentals"
+    ]
+  },
+
+  "certifications": [
+    {
+      "_comment": "This section is PRIMARY - PM",
+      "name": "Project Management Professional (PMP)",
+      "issuer": "PMI",
+      "url": "https://www.credly.com/badges/80b81d43-0c5d-4b7d-90f7-1aa8987db0d9/public_url",
+      "image": "assets/badges/pmp.png",
+      "roles": ["pm", "sre", "ux", "enablement"],
+      "tier": "primary"
+    },
+
+    {
+      "name": "Microsoft Certified: AI Transformation Leader",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/MarkGrover-4364/C78506EBECE4F9CB?sharingId=AC7856E3D1B911D5",
+      "image": "assets/badges/ai-transformation-leader.png",
+      "roles": ["pm", "sre", "enablement"],
+      "tier": "primary"
+    },
+
+    {
+      "name": "IBM Agile Explorer",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/34669ba9-999e-4e8d-a60b-dee7ca981fd5/public_url",
+      "image": "assets/badges/ibm-agile.png",
+      "roles": ["pm", "ux"],
+      "tier": "primary"
+    },
+
+    {
+      "_comment": "This section is PRIMARY - UX",
+      "name": "Enterprise Design Thinking Co-Creator",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/9f5a0c12-e4f3-4dd8-8243-8b3398a67e20/public_url",
+      "image": "assets/badges/edt-cocreator.png",
+      "roles": ["ux"],
+      "tier": "primary"
+    },
+    {
+      "name": "Enterprise Design Thinking Practitioner",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/44194f68-de78-4dff-b15d-ba3f8270525d/public_url",
+      "image": "assets/badges/edt-practitioner.png",
+      "roles": ["ux", "enablement"],
+      "tier": "primary"
+    },
+
+    {
+      "name": "Infrastructure & Systems Management Specialty (Experienced)",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/5319cd27-6b66-4c97-9498-2cd7ef6940dd/public_url",
+      "image": "assets/badges/infrastructure-specialty.png",
+      "roles": ["sre"],
+      "tier": "primary"
+    },
+
+    {
+      "_comment": "This section is SUPPORTING - Cross Role",
+      "name": "Certified Associate in Project Management (CAPM)",
+      "issuer": "PMI",
+      "url": "https://www.credly.com/badges/ab6a8694-2312-49e5-92ca-988be3bb072c/public_url",
+      "image": "assets/badges/capm.png",
+      "roles": ["pm", "ux", "sre", "enablement"],
+      "tier": "supporting"
+    },
+    {
+      "name": "Enterprise Design Thinking – Team Essentials for AI",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/852052af-012d-472a-b64f-dc952bf07234/public_url",
+      "image": "assets/badges/edt-ai.png",
+      "roles": ["ux", "pm"],
+      "tier": "supporting"
+    },
+    {
+      "name": "Coursera Certified Admin",
+      "issuer": "Coursera",
+      "url": "https://coursera.org/share/44febef6e590430a193b36bc2a737551",
+      "image": "assets/badges/coursera_certificate.png",
+      "roles": ["enablement"],
+      "tier": "supporting"
+    },
+    {
+      "name": "Quantum Business Foundations",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/74a6394b-260f-4628-801b-ee6ae121022c/public_url",
+      "image": "assets/badges/quantum.png",
+      "roles": ["pm"],
+      "tier": "supporting"
+    },
+    {
+      "_comment": "This section is PRIMARY - SRE",
+      "name": "IBM Cloud Associate SRE Principles",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/474bf8fa-75a6-4927-8cbe-6eae3af861a5/public_url",
+      "image": "assets/badges/ibm-sre.png",
+      "roles": ["sre"],
+      "tier": "supporting"
+    },
+    {
+      "name": "Trustworthy AI and AI Ethics",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/2cd99316-5ef6-4a91-99d6-cc37bc2a51b4/public_url",
+      "image": "assets/badges/ai-ethics.png",
+      "roles": ["ux", "pm", "sre"],
+      "tier": "supporting"
+    },
+    {
+      "name": "Advancing Accessibility",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/b4be1bf6-49c4-4d15-8551-b5777ef9cef4/public_url",
+      "image": "assets/badges/accessibility.png",
+      "roles": ["ux"],
+      "tier": "supporting"
+    },
+    {
+      "name": "IBM AI Skills Academy Faculty SME",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/158b5bb2-9562-4b09-9b5b-625e35316341/public_url",
+      "image": "assets/badges/ai-faculty.png",
+      "roles": ["enablement"],
+      "tier": "supporting"
+    },
+    {
+      "name": "IBM Mentor",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/6e225f0b-a7fe-4f95-b328-47078e763927/public_url",
+      "image": "assets/badges/mentor.png",
+      "roles": ["pm", "ux"],
+      "tier": "supporting"
+    },
+    {
+      "name": "IBM Recognized Teacher/Educator",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/cdefd5cd-d795-4ba5-89dd-965604366e9b/public_url",
+      "image": "assets/badges/teacher.png",
+      "roles": ["enablement"],
+      "tier": "supporting"
+    },
+    {
+      "name": "IBM Digital Learning Developer",
+      "issuer": "IBM",
+      "url": "https://www.credly.com/badges/35a1a465-b02f-4655-a2c1-28760effec28/public_url",
+      "image": "assets/badges/ibm-dld.png",
+      "roles": ["ux", "enablement"],
+      "tier": "supporting"
+    },
+    {
+      "name": "CompTIA CTT+ Classroom Trainer Certification",
+      "issuer": "CompTIA",
+      "url": "https://www.credly.com/badges/3261ceca-a6c7-45ec-afda-2fe523b5f448/public_url",
+      "image": "assets/badges/cttplus.png",
+      "roles": ["enablement"],
+      "tier": "supporting"
+    },
+
+    {
+      "_comment": "This section is FOUNDATIONAL / HISTORIAL",
+      "name": "CompTIA A+ Certification",
+      "issuer": "CompTIA",
+      "url": "https://www.credly.com/badges/accb772d-7a0d-4743-8b63-a99055ca77b3/public_url",
+      "image": "assets/badges/comptia-a.png",
+      "roles": ["sre"],
+      "tier": "foundational"
+    },
+
+    {
+      "name": "Microsoft Certified Professional",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/markgrover-4364/transcript/vjj3wbz20pkrgwp?tab=credentials-tab",
+      "image": "assets/badges/mcp.png",
+      "roles": ["sre"],
+      "tier": "foundational"
+    },
+    {
+      "name": "Microsoft Certified Systems Administrator – Windows Server 2003",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/markgrover-4364/transcript/vjj3wbz20pkrgwp?tab=credentials-tab",
+      "image": "assets/badges/mcsa.jpg",
+      "roles": ["sre"],
+      "tier": "foundational"
+    },
+    {
+      "name": "Microsoft Certified Technology Specialist - Windows 7",
+      "issuer": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/users/markgrover-4364/transcript/vjj3wbz20pkrgwp?tab=credentials-tab",
+      "image": "assets/badges/mcts.png",
+      "roles": ["sre"],
+      "tier": "foundational"
+    }
+  ]
+}

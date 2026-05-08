@@ -1,0 +1,290 @@
+<!doctype html>
+
+<!-- Example URLs you can now send
+
+    Generic
+    https://yourdomain.com/
+
+    UX role
+    https://yourdomain.com/?role=ux
+
+    SRE role
+    https://yourdomain.com/?role=sre
+
+    Program Manager
+    https://yourdomain.com/?role=pm
+
+You can literally paste these into job applications. -->
+
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-LWG3HW7RZM"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-LWG3HW7RZM");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Cache-Control"
+      content="no-cache, no-store, must-revalidate"
+    />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Mark Grover | Professional Profile</title>
+
+    <link rel="stylesheet" href="./css/styles.css?v=202604231" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- Updated Navigation 3/20/26 -->
+    <header class="top-nav">
+      <div class="nav-left">
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="logo">Mark Grover</span>
+      </div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#resume">Resume</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <div class="role-control">
+          <span class="role-label">Viewing as:</span>
+          <select id="role-dropdown"></select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section id="home" class="hero">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">Mark Grover</h1>
+              <p class="hero-subtitle" id="hero-role-label">
+                Sr. Program Manager • UX Program Manager • Sr. Technical
+                Enablement •
+                <span class="no-break">Site Reliability Engineer</span>
+              </p>
+
+              <div id="home-headline" class="hero-headline"></div>
+              <div id="about-content" class="hero-about"></div>
+
+              <div class="hero-actions">
+                <a href="#portfolio" class="btn">View Portfolio</a>
+                <a href="#resume" class="btn secondary">Resume</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+              </div>
+            </div>
+
+            <div class="hero-image">
+              <img
+                src="assets/images/mark_grover_headshot.png"
+                alt="Mark Grover"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section id="impact">
+          <h2>Impact</h2>
+          <div class="impact-grid"></div>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <p class="skills-description">
+            Select a skill to highlight portfolio projects demonstrating that
+            capability.
+          </p>
+          <ul class="skills-list"></ul>
+          <button id="clear-skill">Clear Skill Filter</button>
+        </section>
+
+        <section id="portfolio">
+          <h2>Portfolio</h2>
+          <p class="section-description">
+            My career has spanned multiple roles and disciplines. Select a
+            project card to explore the case study, approach, and measurable
+            outcomes.
+          </p>
+          <div class="cards"></div>
+        </section>
+
+        <section id="certifications">
+          <h2>Certifications & Credentials</h2>
+
+          <p id="credential-summary" class="credential-summary"></p>
+
+          <h3>Featured Credentials</h3>
+          <div class="cert-featured"></div>
+
+          <h3>Supporting Credentials</h3>
+          <div class="cert-supporting"></div>
+
+          <button id="toggle-historical" class="cert-toggle">
+            View Foundational & Historical Credentials
+          </button>
+
+          <div class="cert-historical hidden"></div>
+        </section>
+
+        <section id="resume">
+          <h2>Resume</h2>
+
+          <p class="section-description">
+            <!-- The downloadable resume is tailored to the role selected and indicated in the role selector.  -->
+            Thank you for your interest in my Resume. Feel free to download and
+            share.
+          </p>
+          <a
+            id="resume-download"
+            class="btn"
+            href="assets/Mark-Grover-Resume-General.pdf"
+            download
+          >
+            Download Resume (PDF)
+          </a>
+        </section>
+
+        <section id="testimonials">
+          <h2>Testimonials</h2>
+          <div class="carousel">
+            <button class="carousel-btn left" id="testimonial-prev">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="carousel-track" id="testimonial-track">
+              <div class="testimonials-grid"></div>
+            </div>
+            <button class="carousel-btn right" id="testimonial-next">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+          <div class="carousel-dots" id="testimonial-dots"></div>
+        </section>
+
+        <section id="contact">
+          <h2>Contact Me</h2>
+
+          <!-- Email -->
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+
+            <span id="email-text" class="contact-text">
+              mark@markjgrover.com
+            </span>
+
+            <button
+              id="copy-email"
+              class="copy-btn"
+              aria-label="Copy email address"
+              title="Copy email address"
+            >
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+
+          <!-- Actions -->
+          <div class="contact-actions">
+            <a href="assets/Mark-Grover.vcf" class="btn vcard-btn" download>
+              <i class="fa-solid fa-address-card"></i>
+              Download vCard
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/markjgrover/"
+              target="_blank"
+              rel="noopener"
+              class="btn linkedin-btn"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+              Connect on LinkedIn
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+      <div class="modal-content" role="dialog" aria-modal="true">
+        <button class="modal-close" aria-label="Close project details">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h3 id="modal-title"></h3>
+
+        <h4>The Challenge</h4>
+        <p id="modal-challenge"></p>
+
+        <h4>My Role</h4>
+        <p id="modal-role"></p>
+
+        <h4>What I Did</h4>
+        <ul id="modal-actions"></ul>
+
+        <h4>Results</h4>
+        <ul id="modal-results"></ul>
+
+        <h4>Skills Demonstrated</h4>
+        <p id="modal-skills"></p>
+
+        <h4>Tools & Technologies</h4>
+        <ul id="modal-tools"></ul>
+      </div>
+    </div>
+
+    <div id="role-onboarding" class="onboarding hidden">
+      <div class="onboarding-overlay"></div>
+
+      <div class="onboarding-tooltip">
+        <div class="arrow"></div>
+        <p>
+          You're viewing the <strong>Sr. Program Manager</strong> experience.
+          Use the dropdown above to explore other roles.
+          <!-- Tailor your experience by selecting a role.<br />
+          Try <strong>Sr. Program Manager</strong> to start. -->
+        </p>
+        <button id="onboarding-close">Got it</button>
+      </div>
+    </div>
+
+    <!-- GO TO TOP BUTTON -->
+    <button
+      id="back-to-top"
+      class="back-to-top hidden"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- RETURN BUTTON -->
+    <button id="return-to-position" class="return-btn hidden">↩ Return</button>
+
+    <script src="./js/main.js?v=202604231"></script>
+  </body>
+</html>
