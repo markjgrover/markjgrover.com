@@ -117,7 +117,18 @@ When the role dropdown changes, `applyRole()` is called again with the new role 
 
 ## Running Locally
 
-No build step required. Serve the `staging/` directory with any static file server:
+No build step required. Serve the `portfolio/` directory with any static file server:
+
+### VS Code Live Server (Recommended)
+
+If you use VS Code, the Live Server extension is the easiest way to run the site locally.
+
+1. Install the [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) by Ritwick Dey
+2. Open the `markjgrover.com` folder in VS Code
+3. Right-click `index.html` in the file explorer and select **Open with Live Server**
+4. The site will open automatically at `http://127.0.0.1:5500`
+
+Live Server watches for file changes and reloads the browser automatically — no manual refresh needed.
 
 ```bash
 # Python
